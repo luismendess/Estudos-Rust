@@ -2,11 +2,9 @@
 
 Para inicializar um novo projeto Rust, você usa o comando `cargo new + nome_do_projeto`. Essa ação cria um novo diretório contendo arquivos essenciais estruturados da seguinte forma:
 
-first_project/
-
-  |- Cargo.toml
-  
-  |- src/       
+first_project/    
+  |- Cargo.toml    
+  |- src/
       |- main.rs
       
 
