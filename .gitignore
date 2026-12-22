@@ -1,0 +1,6 @@
+# Rust - arquivos de compilação
+target/
+
+# Executáveis e arquivos de depuração
+*.exe
+*.pdb

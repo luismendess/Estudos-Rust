@@ -1,0 +1,6 @@
+[package]
+name = "calculo_fatorial"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
