@@ -4,7 +4,7 @@ Para inicializar um novo projeto Rust, você usa o comando `cargo new + nome_do_
 
 first_project/    
   |- Cargo.toml    
-  |- src/
+  |- src/  
       |- main.rs
       
 
