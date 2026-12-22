@@ -6,8 +6,7 @@ first_project/
 
   |- Cargo.toml
   
-  |- src/
-  
+  |- src/       
       |- main.rs
       
 
