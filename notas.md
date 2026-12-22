@@ -21,7 +21,9 @@ A seção [package] fornece metadados essenciais sobre o seu projeto Rust. Esta 
 
 [package]
 name = "first_project" *define o nome do projeto*
+
 version = "0.1.0"      *define a versão do projeto*
+
 authors = ["Tux Penguin <Tux@Linux.com>"] *define o(s) autor(es) do projeto*
 
 A tabela [dependencies] lista todos os crates externos dos quais seu projeto depende. Eles são especificados como pares chave-valor, onde a chave é o nome do crate e o valor indica a versão necessária.
